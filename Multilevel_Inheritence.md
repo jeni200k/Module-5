@@ -26,7 +26,9 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+<img width="980" height="1160" alt="multilevel_inheritance_person" src="https://github.com/user-attachments/assets/ed78061d-e47b-4462-8ca5-563344dc22f5" />
+
 
 ## Sample Output
+<img width="1430" height="980" alt="Screenshot 2026-12-11 204653" src="https://github.com/user-attachments/assets/3dcfe2fc-91c3-4258-bdcf-d4084ce80b3d" />
 
