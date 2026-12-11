@@ -21,9 +21,11 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+<img width="900" height="455" alt="python_destructor_demo" src="https://github.com/user-attachments/assets/c97ff9ed-0d6d-4c76-871a-b5925e2862d3" />
+
 
 ## 🧪 Output
+<img width="1380" height="972" alt="Screenshot 2026-12-11 203954" src="https://github.com/user-attachments/assets/726a013d-3baf-41af-8863-143bfe64bee7" />
 
 ## Result
-
+Thus, the program demonstrates a constructor initializing an object and a destructor displaying a message when the object is deleted.
